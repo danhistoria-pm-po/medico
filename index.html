@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Henrique Alencar | Cardiologia e Clínica Médica (Modelo Prisma Digital)</title>
+  <meta name="description" content="Atendimento médico individualizado, check-up cardiovascular e acompanhamento clínico. Agende sua consulta diretamente pelo WhatsApp." />
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Plus Jakarta Sans & Lora -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Lora"', 'serif'],
+          },
+          colors: {
+            navy: {
+              50: '#f0f5fa',
+              100: '#dce7f3',
+              200: '#bed3ea',
+              500: '#2563eb',
+              600: '#1d4ed8',
+              700: '#1e40af',
+              800: '#1e3a8a',
+              900: '#0f2544',
+              950: '#09172b',
+            },
+            slatebg: {
+              50: '#f8fafc',
+              100: '#f1f5f9',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slatebg-50 text-slate-800 font-sans antialiased selection:bg-navy-100 selection:text-navy-900">
+
+  <!-- Barra Superior de Aviso (Demonstração Prisma Digital) -->
+  <div class="bg-navy-950 text-white text-xs py-2 px-4 text-center">
+    <span class="opacity-90">Página modelo demonstrativa para médicos desenvolvida pela</span>
+    <a href="https://www.prismadigital.net.br" target="_blank" rel="noopener noreferrer" class="font-semibold underline hover:text-navy-200 ml-1">
+      Prisma Digital
+    </a>
+    <span class="hidden sm:inline opacity-75"> • Personalizável com sua especialidade, CRM e identidade</span>
+  </div>
+
+  <!-- Cabeçalho / Navbar -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-navy-800 text-white flex items-center justify-center font-serif font-bold text-base shadow-sm tracking-tight">
+          HA
+        </div>
+        <div>
+          <span class="font-serif font-bold text-base sm:text-lg text-slate-900 block leading-none">Dr. Henrique Alencar</span>
+          <span class="text-[11px] text-navy-700 font-medium tracking-wide uppercase">Cardiologia • CRM-SP 000.000</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="#sobre" class="hover:text-navy-600 transition">Sobre o Médico</a>
+        <a href="#atuacao" class="hover:text-navy-600 transition">Áreas de Atuação</a>
+        <a href="#consulta" class="hover:text-navy-600 transition">Como é a Consulta</a>
+        <a href="#formacao" class="hover:text-navy-600 transition">Formação</a>
+        <a href="#faq" class="hover:text-navy-600 transition">Dúvidas</a>
+      </nav>
+
+      <a href="https://wa.me/5512999999999?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Henrique%20Alencar."
+         target="_blank" rel="noopener noreferrer"
+         class="inline-flex items-center gap-2 bg-navy-700 hover:bg-navy-800 text-white text-sm font-semibold px-4 py-2.5 rounded-full shadow-sm transition">
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+        <span>Agendar Consulta</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section (Foco na Autoridade Individual do Médico) -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-navy-50 via-white to-slatebg-50 pt-10 pb-16 md:pt-16 md:pb-24 border-b border-slate-200/70">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 items-center">
+      
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 bg-white border border-navy-200 text-navy-800 text-xs font-semibold px-3.5 py-1.5 rounded-full shadow-sm">
+          <span class="w-2 h-2 rounded-full bg-navy-600"></span>
+          Cardiologia Clínica e Preventiva • RQE 00000 (Ilustrativo)
+        </div>
+
+        <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 leading-tight">
+          Prevenção cardiovascular e cuidado médico atento à sua história.
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+          Atendimento médico individualizado para diagnóstico preciso, controle de hipertensão, check-up preventivo e acompanhamento contínuo da saúde do coração, sem pressa e com orientação clara em cada etapa.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+          <a href="https://wa.me/5512999999999?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Henrique%20Alencar."
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2.5 bg-navy-700 hover:bg-navy-800 text-white font-semibold px-7 py-4 rounded-xl shadow-md hover:shadow-lg transition text-base">
+            <span>Agendar pelo WhatsApp</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+          </a>
+          <a href="#atuacao"
+             class="inline-flex items-center justify-center gap-2 bg-white hover:bg-navy-50 text-navy-900 border border-slate-300 font-semibold px-6 py-4 rounded-xl transition text-base">
+            Conhecer Áreas de Atuação
+          </a>
+        </div>
+
+        <!-- Credenciais Rápidas -->
+        <div class="grid grid-cols-3 gap-4 pt-4 border-t border-slate-200/80 max-w-lg">
+          <div>
+            <p class="font-serif font-bold text-xl sm:text-2xl text-navy-800">+15 anos</p>
+            <p class="text-xs text-slate-500">De prática clínica</p>
+          </div>
+          <div>
+            <p class="font-serif font-bold text-xl sm:text-2xl text-navy-800">50 min</p>
+            <p class="text-xs text-slate-500">Tempo médio de consulta</p>
+          </div>
+          <div>
+            <p class="font-serif font-bold text-xl sm:text-2xl text-navy-800">Presencial</p>
+            <p class="text-xs text-slate-500">E teleorientação de retorno</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Retrato Principal do Médico -->
+      <div class="lg:col-span-5">
+        <div class="relative rounded-2xl overflow-hidden shadow-xl border-4 border-white bg-slate-200 aspect-[4/4.3] max-w-md mx-auto">
+          <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=850&q=80"
+               alt="Dr. Henrique Alencar - Cardiologista"
+               class="w-full h-full object-cover object-top" />
+          <div class="absolute bottom-3 left-3 right-3 bg-white/95 backdrop-blur p-4 rounded-xl shadow-md border border-navy-100">
+            <p class="font-serif font-bold text-slate-900 text-sm">Dr. Henrique Alencar</p>
+            <p class="text-xs text-navy-700 font-medium">Cardiologista e Clínico Geral • CRM-SP 000.000</p>
+            <p class="text-[11px] text-slate-500 mt-1">Atendimento no Centro Médico Vitalis – Lorena/SP</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Seção Sobre o Médico (Biografia e Abordagem) -->
+  <section id="sobre" class="py-16 md:py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-5">
+        <div class="rounded-2xl overflow-hidden shadow-lg border border-slate-200 aspect-[4/3] bg-slate-100">
+          <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80"
+               alt="Atendimento médico humanizado e escuta atenta"
+               class="w-full h-full object-cover" />
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 space-y-5">
+        <span class="text-navy-600 font-semibold text-xs uppercase tracking-wider">Trajetória e Filosofia de Atendimento</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900">
+          Medicina baseada em evidências aliada à escuta humana
+        </h2>
+        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+          Acredito que um diagnóstico seguro começa antes mesmo dos exames: nasce de uma conversa calma, detalhada e sem julgamentos. Durante a consulta, avaliamos seus hábitos, histórico familiar, exames anteriores e objetivos de saúde para construir um plano terapêutico realista e sustentável.
+        </p>
+        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+          Meu foco é traduzir termos médicos complexos em orientações práticas para o seu dia a dia, evitando excesso de medicações desnecessárias e priorizando a prevenção de eventos cardiovasculares.
+        </p>
+
+        <div class="grid sm:grid-cols-2 gap-4 pt-2">
+          <div class="flex items-start gap-3 bg-navy-50/70 p-4 rounded-xl border border-navy-100">
+            <span class="w-7 h-7 rounded-lg bg-navy-700 text-white flex items-center justify-center text-xs font-bold shrink-0">1</span>
+            <div>
+              <h3 class="font-bold text-slate-900 text-sm">Plano de Cuidado Individual</h3>
+              <p class="text-xs text-slate-600 mt-0.5">Metas claras de pressão arterial, colesterol, sono e atividade física.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 bg-navy-50/70 p-4 rounded-xl border border-navy-100">
+            <span class="w-7 h-7 rounded-lg bg-navy-700 text-white flex items-center justify-center text-xs font-bold shrink-0">2</span>
+            <div>
+              <h3 class="font-bold text-slate-900 text-sm">Acompanhamento Contínuo</h3>
+              <p class="text-xs text-slate-600 mt-0.5">Retorno incluído em até 30 dias para revisão completa dos exames.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Áreas de Atuação / Quando Procurar -->
+  <section id="atuacao" class="py-16 md:py-20 bg-slatebg-50 border-y border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-2xl mb-12">
+        <span class="text-navy-600 font-semibold text-xs uppercase tracking-wider">Especialidade e Foco Clínico</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-1">
+          Como posso ajudar na sua saúde hoje
+        </h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base">
+          Principais motivos de consulta e acompanhamento em consultório:
+        </p>
+      </div>
+
+      <div id="grid-atuacao" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Cards preenchidos via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Etapas da Consulta -->
+  <section id="consulta" class="py-16 md:py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-navy-600 font-semibold text-xs uppercase tracking-wider">Jornada do Paciente</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-1">
+          O que esperar do seu atendimento
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-slatebg-50 border border-slate-200/90 rounded-2xl p-6 space-y-3">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-navy-700 bg-navy-100 px-3 py-1 rounded-full">Etapa 01</span>
+          <h3 class="font-serif font-bold text-lg text-slate-900">Avaliação Clínica Completa</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Anamnese detalhada, aferição de pressão arterial, exame físico cardiovascular e eletrocardiograma de repouso realizado no próprio consultório quando indicado.
+          </p>
+        </div>
+
+        <div class="bg-slatebg-50 border border-slate-200/90 rounded-2xl p-6 space-y-3">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-navy-700 bg-navy-100 px-3 py-1 rounded-full">Etapa 02</span>
+          <h3 class="font-serif font-bold text-lg text-slate-900">Solicitação Racional de Exames</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Pedido criterioso de exames laboratoriais, MAPA, Holter ou ecocardiograma apenas quando realmente necessários para confirmar o diagnóstico.
+          </p>
+        </div>
+
+        <div class="bg-slatebg-50 border border-slate-200/90 rounded-2xl p-6 space-y-3">
+          <span class="inline-block text-xs font-bold uppercase tracking-wider text-navy-700 bg-navy-100 px-3 py-1 rounded-full">Etapa 03</span>
+          <h3 class="font-serif font-bold text-lg text-slate-900">Retorno e Conduta Personalizada</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Consulta de retorno em até 30 dias para interpretação conjunta dos resultados, ajuste fino de prescrições digitais e orientações preventivas.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção Formação Acadêmica e Credenciais -->
+  <section id="formacao" class="py-16 md:py-20 bg-navy-900 text-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 grid md:grid-cols-12 gap-8 items-center">
+      <div class="md:col-span-5 space-y-3">
+        <span class="text-navy-200 font-semibold text-xs uppercase tracking-wider">Qualificação Profissional</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold leading-snug">
+          Formação Médica e Títulos
+        </h2>
+        <p class="text-navy-100 text-sm leading-relaxed">
+          Atualização científica constante em congressos nacionais e diretrizes da Sociedade Brasileira de Cardiologia.
+        </p>
+      </div>
+
+      <div class="md:col-span-7 bg-navy-800/80 border border-navy-700 rounded-2xl p-6 sm:p-8 space-y-4">
+        <div class="border-b border-navy-700 pb-3.5">
+          <p class="font-bold text-white text-sm sm:text-base">Graduação em Medicina</p>
+          <p class="text-xs text-navy-200 mt-0.5">Universidade de São Paulo (USP) • CRM-SP 000.000 (Dados Ilustrativos)</p>
+        </div>
+        <div class="border-b border-navy-700 pb-3.5">
+          <p class="font-bold text-white text-sm sm:text-base">Residência Médica em Clínica Médica</p>
+          <p class="text-xs text-navy-200 mt-0.5">Hospital das Clínicas • Registro de Qualificação de Especialista</p>
+        </div>
+        <div class="border-b border-navy-700 pb-3.5">
+          <p class="font-bold text-white text-sm sm:text-base">Especialização em Cardiologia Clínica</p>
+          <p class="text-xs text-navy-200 mt-0.5">Instituto do Coração (InCor) • Título de Especialista SBC / AMB</p>
+        </div>
+        <div>
+          <p class="font-bold text-white text-sm sm:text-base">Membro Titular</p>
+          <p class="text-xs text-navy-200 mt-0.5">Sociedade Brasileira de Cardiologia (SBC) e Sociedade de Cardiologia do Estado de São Paulo (SOCESP)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seção FAQ (Acordeão) -->
+  <section id="faq" class="py-16 md:py-20 bg-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <span class="text-navy-600 font-semibold text-xs uppercase tracking-wider">Dúvidas Frequentes</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900 mt-1">
+          Perguntas sobre agendamento e atendimento
+        </h2>
+      </div>
+
+      <div id="faq-container" class="space-y-3">
+        <!-- Itens preenchidos via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Localização e Agendamento -->
+  <section class="py-16 bg-slatebg-100 border-t border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid md:grid-cols-2 gap-10 items-center">
+      <div class="space-y-4">
+        <span class="text-navy-700 font-semibold text-xs uppercase tracking-wider">Consultório Médico</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-900">Agende sua consulta</h2>
+        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+          Entre em contato com minha secretária pelo WhatsApp para consultar disponibilidade de horários, valores de consulta particular e emissão de recibo para reembolso.
+        </p>
+        <ul class="space-y-2 text-sm text-slate-700 pt-1">
+          <li><strong>Local:</strong> Edifício Medical Center, Sala 402 – Centro, Lorena – SP</li>
+          <li><strong>Atendimento:</strong> Segunda a Sexta, das 08h00 às 18h00</li>
+          <li><strong>WhatsApp do Consultório:</strong> (12) 99999-9999</li>
+        </ul>
+        <div class="pt-3">
+          <a href="https://wa.me/5512999999999?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Henrique%20Alencar."
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2.5 bg-navy-700 hover:bg-navy-800 text-white font-semibold px-6 py-3.5 rounded-xl shadow-sm transition">
+            <span>Agendar Horário pelo WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="bg-white border border-navy-200 rounded-2xl p-6 sm:p-8 shadow-sm space-y-3 text-sm">
+        <span class="inline-block bg-navy-50 text-navy-800 text-xs font-bold px-3 py-1 rounded-full">
+          Mostruário Prisma Digital • Perfil Médico Individual
+        </span>
+        <p class="font-serif font-bold text-lg text-slate-900">Doutor(a), quer uma página exclusiva como esta?</p>
+        <p class="text-slate-600 leading-relaxed">
+          Desenvolvemos sua Landing Page profissional com domínio próprio (ex.: <em>drseunome.com.br</em>), alinhada às normas de publicidade médica do CFM, destacando sua formação, RQE e botão direto para o WhatsApp da sua secretária.
+        </p>
+        <a href="https://www.prismadigital.net.br" target="_blank" rel="noopener noreferrer"
+           class="inline-block text-navy-700 font-bold hover:underline pt-1">
+          Solicitar minha página na Prisma Digital →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="bg-navy-950 text-slate-400 text-xs py-8 px-4">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p>© 2026 Dr. Henrique Alencar (Modelo Demonstrativo). CRM-SP 000.000 • RQE 00000.</p>
+      <p>
+        Desenvolvido por
+        <a href="https://www.prismadigital.net.br" target="_blank" rel="noopener noreferrer" class="text-white font-semibold hover:underline">
+          Prisma Digital
+        </a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante WhatsApp (Azul Institucional) -->
+  <a href="https://wa.me/5512999999999?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20uma%20consulta%20com%20o%20Dr.%20Henrique%20Alencar."
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Agendar pelo WhatsApp"
+     class="fixed bottom-5 right-5 z-50 bg-navy-700 hover:bg-navy-800 text-white p-4 rounded-full shadow-lg hover:scale-105 transition flex items-center gap-2 border border-navy-500/40">
+    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+    <span class="hidden sm:inline text-sm font-semibold pr-1">Agendar</span>
+  </a>
+
+  <script>
+    const WHATSAPP_NUMBER = "5512999999999";
+
+    const areasAtuacao = [
+      {
+        titulo: "Check-up Cardiovascular",
+        descricao: "Avaliação preventiva completa para identificar fatores de risco silenciosos antes mesmo do surgimento de sintomas.",
+        tag: "Prevenção"
+      },
+      {
+        titulo: "Hipertensão Arterial",
+        descricao: "Diagnóstico, investigação de causas secundárias e ajuste individualizado do tratamento para controle estável da pressão.",
+        tag: "Acompanhamento"
+      },
+      {
+        titulo: "Risco Cirúrgico",
+        descricao: "Avaliação pré-operatória com eletrocardiograma e emissão ágil de laudo cardiológico para cirurgias eletivas.",
+        tag: "Pré-operatório"
+      },
+      {
+        titulo: "Colesterol e Metabolismo",
+        descricao: "Manejo integrado de dislipidemias, resistência insulínica e prevenção de aterosclerose com foco em longevidade.",
+        tag: "Saúde Metabólica"
+      },
+      {
+        titulo: "Avaliação para Esportes",
+        descricao: "Exame clínico e cardiológico para iniciantes ou praticantes regulares de corrida, ciclismo e academia.",
+        tag: "Esporte Seguro"
+      },
+      {
+        titulo: "Arritmias e Palpitações",
+        descricao: "Investigação de falta de ar, cansaço aos esforços, tonturas e alterações no ritmo cardíaco.",
+        tag: "Diagnóstico"
+      }
+    ];
+
+    const faqs = [
+      {
+        pergunta: "O atendimento é particular ou aceita convênios?",
+        resposta: "Atendemos na modalidade particular com emissão de nota fiscal detalhada para solicitação de reembolso junto ao seu plano de saúde. Consulte nossa secretária pelo WhatsApp para verificar convênios credenciados."
+      },
+      {
+        pergunta: "O retorno para mostrar exames está incluído?",
+        resposta: "Sim. O retorno médico para avaliação dos exames solicitados na primeira consulta está garantido dentro do prazo de até 30 dias, sem custo adicional."
+      },
+      {
+        pergunta: "Preciso levar exames antigos na primeira consulta?",
+        resposta: "Sim, sempre que possível. Exames de sangue recentes, eletrocardiogramas anteriores e a lista (ou fotos) das medicações que você utiliza ajudam muito na avaliação."
+      },
+      {
+        pergunta: "É possível realizar eletrocardiograma no dia da consulta?",
+        resposta: "Sim, realizamos o eletrocardiograma de repouso diretamente no consultório durante o atendimento, sem necessidade de agendar em outro local."
+      }
+    ];
+
+    // Renderizar Áreas de Atuação
+    const gridAtuacao = document.getElementById("grid-atuacao");
+    areasAtuacao.forEach(item => {
+      const msg = encodeURIComponent(`Olá! Gostaria de agendar uma consulta com o Dr. Henrique Alencar sobre ${item.titulo}.`);
+      const card = document.createElement("div");
+      card.className = "bg-white hover:bg-navy-50/40 border border-slate-200/90 hover:border-navy-300 rounded-2xl p-6 flex flex-col justify-between transition shadow-sm hover:shadow-md";
+      card.innerHTML = `
+        <div>
+          <span class="inline-block text-[11px] font-semibold text-navy-800 bg-navy-100 px-2.5 py-1 rounded-full mb-3">
+            ${item.tag}
+          </span>
+          <h3 class="font-serif font-bold text-lg text-slate-900 mb-2">${item.titulo}</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-5">${item.descricao}</p>
+        </div>
+        <a href="https://wa.me/${WHATSAPP_NUMBER}?text=${msg}" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center justify-between w-full text-sm font-semibold text-navy-700 hover:text-navy-950 pt-3 border-t border-slate-200/80">
+          <span>Agendar consulta</span>
+          <span>→</span>
+        </a>
+      `;
+      gridAtuacao.appendChild(card);
+    });
+
+    // Renderizar FAQ
+    const faqContainer = document.getElementById("faq-container");
+    faqs.forEach((item, idx) => {
+      const wrapper = document.createElement("div");
+      wrapper.className = "border border-slate-200 rounded-xl overflow-hidden bg-slatebg-50";
+      wrapper.innerHTML = `
+        <button type="button" data-faq-toggle="${idx}"
+                class="w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-slate-900 text-sm sm:text-base hover:bg-navy-50/60 transition">
+          <span>${item.pergunta}</span>
+          <span class="text-navy-700 font-bold text-lg shrink-0" id="faq-icon-${idx}">+</span>
+        </button>
+        <div id="faq-body-${idx}" class="hidden px-5 pb-4 text-sm text-slate-600 leading-relaxed border-t border-slate-200/60 pt-3 bg-white">
+          ${item.resposta}
+        </div>
+      `;
+      faqContainer.appendChild(wrapper);
+    });
+
+    faqContainer.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-faq-toggle]");
+      if (!btn) return;
+      const idx = btn.getAttribute("data-faq-toggle");
+      const body = document.getElementById(`faq-body-${idx}`);
+      const icon = document.getElementById(`faq-icon-${idx}`);
+      const isHidden = body.classList.contains("hidden");
+      body.classList.toggle("hidden");
+      icon.textContent = isHidden ? "−" : "+";
+    });
+  </script>
+</body>
+</html>
